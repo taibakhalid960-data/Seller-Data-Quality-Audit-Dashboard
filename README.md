@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-The **Seller Data Quality Audit Dashboard** is an end-to-end data analytics project designed to analyze seller catalog data, identify data quality issues, monitor compliance, and evaluate operational performance.
+The Seller Data Quality Audit Dashboard is an end-to-end data analytics project designed to analyze seller catalog data, identify data quality issues, monitor compliance, and evaluate operational performance.
 
 The project uses SQL and Databricks for data analysis and transformation, along with Power BI to develop an interactive dashboard that converts raw seller data into meaningful business insights.
 
@@ -26,7 +26,7 @@ The project uses SQL and Databricks for data analysis and transformation, along 
 
 ## Dataset Description
 
-The project uses a synthetic dataset containing **5,000 seller catalog records**.
+The project uses a synthetic dataset containing 5,000 seller catalog records.
 
 ### Key Columns
 
@@ -48,18 +48,18 @@ The project uses a synthetic dataset containing **5,000 seller catalog records**
 
 The project follows the Medallion Architecture concept:
 
-**1. Bronze Layer – Raw Data**
+1. Bronze Layer – Raw Data
 - Ingested the original seller dataset into Databricks.
 - Preserved the source data for analysis.
 
-**2. Silver Layer – Data Quality Analysis**
+2. Silver Layer – Data Quality Analysis
 - Analyzed missing product attributes.
 - Identified duplicate listings.
 - Examined compliance failures.
 - Evaluated audit scores and defect patterns.
 - Performed queue-wise and reviewer-wise analysis.
 
-**3. Gold Layer – Business Reporting**
+3. Gold Layer – Business Reporting
 - Prepared business-oriented KPI calculations.
 - Analyzed monthly performance trends.
 - Evaluated category and queue performance.
